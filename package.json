@@ -12,7 +12,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qencode-dev/webrtc-kit"
+    "url": "git+https://github.com/Qencode-Corp/webrtc-kit"
   },
   "keywords": [
     "WebRTC"
@@ -20,9 +20,9 @@
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/qencode-dev/webrtc-kit/issues"
+    "url": "https://github.com/Qencode-Corp/webrtc-kit/issues"
   },
-  "homepage": "https://github.com/qencode-dev/webrtc-kit#readme",
+  "homepage": "https://github.com/Qencode-Corp/webrtc-kit#readme",
   "devDependencies": {
     "@types/node": "^25.0.3",
     "copy-webpack-plugin": "^13.0.1",
